@@ -166,7 +166,7 @@ const nikish = {
 <div align="center">
  
 <a href="https://github.com/Exos-Niki"><img src="https://img.shields.io/badge/GitHub-Exos--Niki-050505?style=for-the-badge&logo=github&logoColor=ff0033" alt="github"/></a>
-<a href="https://www.linkedin.com/in/nikish-m/"><img src="https://img.shields.io/badge/LinkedIn-Connect-050505?style=for-the-badge&logo=linkedin&logoColor=ff1744" alt="linkedin"/></a>
+<a href="https://www.linkedin.com/in/nikish-m/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-050505?style=for-the-badge&logo=linkedin&logoColor=ff1744" alt="linkedin"/></a>
 <a href="mailto:nikimohan12@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hi-050505?style=for-the-badge&logo=gmail&logoColor=ff4d4d" alt="email"/></a>
  
 </div>
