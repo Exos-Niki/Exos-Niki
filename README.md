@@ -182,14 +182,12 @@ const nikish = {
 <br/>
  
 <img src="https://img.shields.io/badge/Made%20with-Python%20%26%20Node.js-050505?style=flat-square&logo=python&logoColor=ff0033" alt="made with"/>
-<img src="https://img.shields.io/badge/Powered%20by-Coffee%20%26%20Curiosity-050505?style=flat-square&logo=buymeacoffee&logoColor=ff1744" alt="powered by"/>
+<img src="https://img.shields.io/badge/Powered%20by-Coffee%20%26%20Curiosity-050505?style=flat-square&logo=buymeacoffee&logoColor=ff1744" target="_blank" alt="powered by"/>
 <img src="https://img.shields.io/badge/Status-Open%20to%20Collaborate-050505?style=flat-square&logo=github&logoColor=ff0033" alt="status"/>
  
 <br/><br/>
  
 <a href="#top">⬆ Back to top</a>
- 
-<sub>© 2026 Nikish · Built in terminal style</sub>
  
 </div>
  
